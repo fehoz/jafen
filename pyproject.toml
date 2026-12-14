@@ -1,0 +1,4 @@
+[project]
+name = "jafen"
+version = "0.1.0"
+description = "jafen: compact log utility for status hist (python)"
